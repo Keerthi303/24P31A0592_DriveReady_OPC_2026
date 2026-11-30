@@ -1,31 +1,57 @@
-
-# GreenNest AI Plant Assistant
+# Day 3 – Biryani House Chatbot
 
 ## About the Project
-In this task, I developed an AI assistant for GreenNest, an indoor plant business. It helps customers with plant prices, availability, plant-care suggestions and order enquiries using an LLM.
+This project is a simple AI-powered chatbot built using LangChain and Groq. It acts as a virtual assistant for Biryani House and answers customer questions about menu prices, food items and extra raita.
 
 ## Technologies Used
 - Python
 - LangChain
 - Groq API
 - Google Colab
-- GPT-OSS 20B
+- CSV
 
-## Implementation
-- Connected the LLM using Groq API and LangChain.
-- Created a system prompt with plant details, prices and business rules.
-- Added a test function to check chatbot responses using a CSV file.
-- Improved the system prompt to ensure product prices are mentioned correctly.
-- Created a function to calculate the total price of plants and decorative pots.
-- Added tools to check plant stock and calculate order prices.
-- Created a LangChain AI agent that uses these tools to answer customer order queries.
+## Tasks Completed
 
-## How to Run
-1. Open the notebook in Google Colab.
-2. Install the required libraries.
-3. Add the Groq API key in Colab Secrets.
-4. Run the cells in order.
-5. Test the chatbot using the provided questions or agent queries.
+### Task 1 – Basic Chatbot
+- Created a chatbot for Biryani House.
+- Added menu details and prices.
+- Used system prompts to control chatbot responses.
+- Added conversation history to remember previous messages.
+- Set a limit for storing chat history.
+
+### Task 2 – Testing
+- Created a CSV file containing 10 test questions.
+- Tested menu prices, quantity calculations and unknown queries.
+- Checked whether chatbot responses included the expected answers.
+
+### Task 3 – Improved System Prompt
+- Updated the system prompt with stricter rules.
+- Prevented the chatbot from guessing unknown information.
+- Made it respond with a fixed message for unsupported queries.
+
+### Task 4 – Temperature Testing
+- Changed the model temperature to 1.0.
+- Ran the test cases multiple times.
+- Observed the chatbot responses and checked whether all test cases passed.
+
+## Sample Menu
+
+| Item | Price |
+|---|---:|
+| Chicken Biryani | Rs 250 |
+| Mutton Biryani | Rs 350 |
+| Veg Biryani | Rs 180 |
+| Extra Raita | Rs 30 |
+
+## Test Results
+
+- Total test cases: 10
+- Passed: 10
+- Failed: 0
+- Pass rate: 100%
+
+## Learning Outcome
+Through this task, I learned how to create a chatbot using LangChain and Groq, maintain conversation history, write effective system prompts, create CSV test cases and compare chatbot responses at different temperature settings.
 
 ## Conclusion
-Through this task, I learned how to create an AI agent using LangChain, connect tools to an LLM, check product availability, calculate prices and test chatbot responses.
+This task helped me understand the basics of building and testing an AI chatbot using Python, LangChain and Groq.
